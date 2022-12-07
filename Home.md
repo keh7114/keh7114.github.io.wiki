@@ -1,3 +1,4 @@
+
 # Project 2 - Docker
 ### CYB-3353-01
 ### Karlie Hanson
@@ -28,3 +29,6 @@ Step 7: Open your web browser and type in https://yourIPaddress/localhost in my 
 Step 8: The openvas login screen should then pop up where you can login using: username: admin password: admin
 
 By using openvas, you can run vulnerability scans, set up targets, and more. 
+
+
+<img width="1276" alt="Screen Shot 2022-12-06 at 10 06 00 AM" src="https://user-images.githubusercontent.com/60195646/206234272-3ba83817-8371-4598-8140-562a4212a0a8.png">
